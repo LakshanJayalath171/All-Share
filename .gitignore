@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+out/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust
+target/
+
+# React Native
+.expo/
+android/.gradle/
+ios/Pods/
+
+# Tauri
+src-tauri/target/
+
+# Testing
+coverage/
